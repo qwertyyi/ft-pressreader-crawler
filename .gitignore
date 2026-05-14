@@ -1,0 +1,5 @@
+echo "ft_crawl_output/" >> .gitignore
+echo "ft_pressreader.log" >> .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo ".DS_Store" >> .gitignore
